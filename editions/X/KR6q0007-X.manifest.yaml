@@ -19,7 +19,7 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0007_000-X.yaml, hash: 'sha256:d624ed36425f6eb0ba1e41f6ec74831a84e7b180233be87df261f8e2f2a9a2e1'}
+  - {seq: 0, filename: KR6q0007_000-X.yaml, hash: 'sha256:5821f68ee88ac9560336fc715e697ea244503b6a674f06e032d2dbc8e9be25c3'}
   - {seq: 1, filename: KR6q0007_001-X.yaml, hash: 'sha256:4c7c9a3641cef7ddbcd54b78b0e978c776ce7faf7f9d6b077d337b682f56e705'}
   - {seq: 2, filename: KR6q0007_002-X.yaml, hash: 'sha256:5eb164b8c99ea2b6a7849eec38154df303c43c41b4f6ee96e0bac1317a63d208'}
   - {seq: 3, filename: KR6q0007_003-X.yaml, hash: 'sha256:f10ecc38104bcb17490917aa374f882113295510f273822c2b8d488a349b42db'}
@@ -51,7 +51,7 @@ assets:
   - {seq: 29, filename: KR6q0007_029-X.yaml, hash: 'sha256:d70373c687e58220c24f585b7742b11781047ee92f54b842ac2367892722edee'}
   - {seq: 30, filename: KR6q0007_030-X.yaml, hash: 'sha256:e95ae8199014ac8a1436f626153acb95d0c9fceb342752e2c3b2c568e66361a8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0007_000-X.markers.yaml, hash: 'sha256:a481f75fb77c579f7164d5dd2b8c40af4d02bd62eeb6fc817f4fdd7a1b696d94'}
+  - {seq: 0, role: markers, filename: assets/KR6q0007_000-X.markers.yaml, hash: 'sha256:1fa6d945d2a995b6f8961939ead1a50a4bcb9e3e7a058fe2b3c0521f7c2e0040'}
   - {seq: 1, role: markers, filename: assets/KR6q0007_001-X.markers.yaml, hash: 'sha256:9780e3dfb4dc73fe25d44a98e1ec751a278324d9677f4ba8020d9f50a8b22717'}
   - {seq: 2, role: markers, filename: assets/KR6q0007_002-X.markers.yaml, hash: 'sha256:2c2ea194ee3e531d3f73a55c5a7619fe022665ffa90bb917dad7c2f77d537311'}
   - {seq: 3, role: markers, filename: assets/KR6q0007_003-X.markers.yaml, hash: 'sha256:c338e7e2a507a1ee9372e462bb988a1999c062ae84189e072ae6430061a2fa58'}
@@ -87,7 +87,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0007_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1556-A 御製建中靖國續燈錄序 〔宋刻〕
@@ -13633,4 +13633,4 @@ table_of_contents:
   label: 恭發願文
   type: mulu
   level: 1
-hash: sha256:3591f1456e21a38120d45b513ebc23687380fb774231de6ea9159964b914aba0
+hash: sha256:015410053788b84ab489b2688f7e9d009aa84b56ee2b3755d904928ac46695e3
